@@ -8,6 +8,7 @@ rules = {
     "json": "JSON文件",
     "txt":  "文本文件",
     "md":   "Markdown文件",
+    "py": "python文件"
 }
 files=os.listdir(folder)
 for f in files:
